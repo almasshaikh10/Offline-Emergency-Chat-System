@@ -1,0 +1,27 @@
+{"direction": "in", "time": "23:01:11", "sender": "SERVER", "type": "SYSTEM", "message": "Welcome! You are User_56961. Use /name <username> to set name. /help for commands."}
+{"direction": "in", "time": "23:01:28", "sender": "SERVER", "type": "JOIN", "message": "\ud83d\udfe2 User_61242 joined (2 online)"}
+{"direction": "in", "time": "23:01:28", "sender": "SERVER", "type": "SYSTEM", "message": "Welcome! You are User_61242. Use /name <username> to set name. /help for commands."}
+{"direction": "out", "time": "23:01:36", "sender": "Unknown", "message": "/help"}
+{"direction": "in", "time": "23:01:36", "sender": "SERVER", "type": "HELP", "message": "\ud83d\udccb COMMANDS:\n  /name <name>   - Set your username\n  /sos [message] - Broadcast SOS\n  /loc <text>    - Share location\n  /users         - List online users\n  /status        - Network status\n  /help          - Show this help\n  /quit          - Disconnect"}
+{"direction": "in", "time": "23:01:58", "sender": "SERVER", "type": "LEAVE", "message": "\ud83d\udd34 User_61242 left (1 remaining)"}
+{"direction": "in", "time": "23:07:14", "sender": "SERVER", "type": "SYSTEM", "message": "Welcome! You are User_49488. Use /name <username> to set name. /help for commands."}
+{"direction": "out", "time": "23:07:22", "sender": "Almas", "message": "/name Almas"}
+{"direction": "in", "time": "23:07:22", "sender": "SERVER", "type": "RENAME", "message": "\u270f\ufe0f User_49488 is now Almas"}
+{"direction": "in", "time": "23:07:38", "sender": "SERVER", "type": "JOIN", "message": "\ud83d\udfe2 User_53430 joined (2 online)"}
+{"direction": "in", "time": "23:07:38", "sender": "SERVER", "type": "SYSTEM", "message": "Welcome! You are User_53430. Use /name <username> to set name. /help for commands."}
+{"direction": "out", "time": "23:07:47", "sender": "Alisha", "message": "/name Alisha"}
+{"direction": "in", "time": "23:07:47", "sender": "SERVER", "type": "RENAME", "message": "\u270f\ufe0f User_53430 is now Alisha"}
+{"direction": "in", "time": "23:07:47", "sender": "SERVER", "type": "RENAME", "message": "\u270f\ufe0f User_53430 is now Alisha"}
+{"direction": "in", "time": "23:08:00", "sender": "SERVER", "type": "JOIN", "message": "\ud83d\udfe2 User_51748 joined (3 online)"}
+{"direction": "in", "time": "23:08:00", "sender": "SERVER", "type": "JOIN", "message": "\ud83d\udfe2 User_51748 joined (3 online)"}
+{"direction": "in", "time": "23:08:00", "sender": "SERVER", "type": "SYSTEM", "message": "Welcome! You are User_51748. Use /name <username> to set name. /help for commands."}
+{"direction": "out", "time": "23:08:20", "sender": "Liba", "message": "/name Liba"}
+{"direction": "in", "time": "23:08:20", "sender": "SERVER", "type": "RENAME", "message": "\u270f\ufe0f User_51748 is now Liba"}
+{"direction": "in", "time": "23:08:20", "sender": "SERVER", "type": "RENAME", "message": "\u270f\ufe0f User_51748 is now Liba"}
+{"direction": "in", "time": "23:08:20", "sender": "SERVER", "type": "RENAME", "message": "\u270f\ufe0f User_51748 is now Liba"}
+{"direction": "out", "time": "23:08:59", "sender": "Almas", "message": "/help"}
+{"direction": "in", "time": "23:08:59", "sender": "SERVER", "type": "HELP", "message": "\ud83d\udccb COMMANDS:\n  /name <name>   - Set your username\n  /sos [message] - Broadcast SOS\n  /loc <text>    - Share location\n  /users         - List online users\n  /status        - Network status\n  /help          - Show this help\n  /quit          - Disconnect"}
+{"direction": "out", "time": "23:09:28", "sender": "Almas", "message": "/SOS"}
+{"direction": "in", "time": "23:09:28", "sender": "Almas", "type": "SOS", "message": "\ud83c\udd98\ud83c\udd98\ud83c\udd98 SOS: EMERGENCY - NEED IMMEDIATE HELP \ud83c\udd98\ud83c\udd98\ud83c\udd98"}
+{"direction": "in", "time": "23:09:28", "sender": "Almas", "type": "SOS", "message": "\ud83c\udd98\ud83c\udd98\ud83c\udd98 SOS: EMERGENCY - NEED IMMEDIATE HELP \ud83c\udd98\ud83c\udd98\ud83c\udd98"}
+{"direction": "in", "time": "23:09:28", "sender": "Almas", "type": "SOS", "message": "\ud83c\udd98\ud83c\udd98\ud83c\udd98 SOS: EMERGENCY - NEED IMMEDIATE HELP \ud83c\udd98\ud83c\udd98\ud83c\udd98"}
